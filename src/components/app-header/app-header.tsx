@@ -7,6 +7,7 @@ import {
 
 import styles from './app-header.module.css';
 
+// TODO пофиксить сброс констуктора при нажатии на любую ссылку
 export const AppHeader = (): React.JSX.Element => {
   return (
     <header className={styles.header}>
